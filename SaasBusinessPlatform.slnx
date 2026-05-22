@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SaasBusinessPlatform.Api/SaasBusinessPlatform.Api.csproj" />
+    <Project Path="src/SaasBusinessPlatform.Application/SaasBusinessPlatform.Application.csproj" />
+    <Project Path="src/SaasBusinessPlatform.Domain/SaasBusinessPlatform.Domain.csproj" />
+    <Project Path="src/SaasBusinessPlatform.Infrastructure/SaasBusinessPlatform.Infrastructure.csproj" />
+  </Folder>
+</Solution>
